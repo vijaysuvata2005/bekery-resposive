@@ -1,0 +1,163 @@
+@media(min-width:0px) and (max-width:992px) {
+    .header-container ul {
+        flex-direction: column;
+        width: 50%;
+        height: 80vh;
+        background-color: rgba(0, 0, 0, 1);
+        color: white;
+        position: fixed;
+        top: 0;
+        left: -100%;
+        transition: 500ms;
+        padding: 50px;
+    }
+
+    .openMenu {
+        left: 0% !important;
+    }
+}
+
+@media(min-width:992px) {
+    #toggle-btn {
+        display: none;
+    }
+}
+
+@media (max-width:992px) {
+    section-two {
+        padding: 60px 15px;
+    }
+
+    .first {
+        max-width: 100%;
+    }
+
+    .about-img {
+        height: 152px;
+        width: 253px;
+    }
+
+    .produc {
+        flex-direction: column;
+    }
+
+    .pro-one {
+        width: 48%;
+    }
+
+}
+
+@media (max-width:900px) {
+    .about-img {
+        display: none;
+    }
+
+    .section-four {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container-five {
+        width: 70%;
+    }
+
+}
+
+@media (max-width:768px) {
+    .section-two {
+        padding: 60px 15px;
+    }
+
+    .first {
+        width: 100%;
+    }
+
+    .product {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col-five {
+        height: 300px;
+    }
+
+    .header-container {
+        height: 50px;
+    }
+
+    .header-img {
+        max-width: 200px;
+        height: 40px;
+    }
+}
+
+@media (max-width:500px) {
+    .product-three {
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+
+
+    }
+}
+
+@media (max-width:690px) {
+    .coloum-six {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .coloum-six .box {
+        width: 80%;
+        margin: auto;
+    }
+
+    .four-btn {
+        margin: auto;
+        width: 100px;
+        align-content: center;
+    }
+
+    .ff {
+        margin: 20px auto;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .right-section {
+        /* max-width: 80%; */
+        width: 80%;
+    }
+}
+
+@media (max-width:554px) {
+    .footer-section {
+        height: 500px;
+        width: 100%;
+
+    }
+
+    .footer-container {
+        flex-direction: column;
+        margin: auto;
+        gap: 20px;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .footer-div {
+        width: 100%;
+        /* padding: 10px; */
+    }
+
+    .container-five {
+        padding-top: 10px;
+    }
+
+
+}
